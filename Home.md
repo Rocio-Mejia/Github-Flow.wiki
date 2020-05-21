@@ -8,7 +8,7 @@ One vs One considera cada par binario de clases y entrena al clasificador en un 
 
 ## Contenido: 
 * Introducción 
-* Que es ?
+* ¿Que es?
 * Ventajas
 * Desventajas
 * Funcionamiento 
