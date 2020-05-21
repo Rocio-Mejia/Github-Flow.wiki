@@ -14,7 +14,7 @@ One vs One considera cada par binario de clases y entrena al clasificador en un 
 * Funcionamiento 
 * Código
 ## Colaboradores:
-1. Lopez Daniel :
+1. Lopez Daniel :[Github](https://github.com/Drani04?fbclid=IwAR0eYZD4N8N5458x9crGZNE6rugif15bp1i_9rYmmkdwUPuMThxvIywcHkU)
 1. Martinez David :[Github ](https://github.com/DavidMtz1?fbclid=IwAR3e0Bs4fHevi_6DTgoDPuZHv9ZHjJ881T2ohESCQV4Bl9oDs9XNrLU3chs)
 1. Mejia Rocio : [Github ](https://github.com/Rocio-Mejia)
 1. Montaño Raul : 
