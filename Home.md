@@ -1,4 +1,4 @@
-### Welcome to the Github-Flow wiki! the One-vs-Rest classifier (a.k.a. One-vs-All)
+### ¡Bienvenido a la wiki! Clasificador One-vs-Rest classifier (a.k.a. One-vs-All)
 
 ## Introducción 
  
